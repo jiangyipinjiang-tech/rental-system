@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>API Test</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <h1>API Test Page</h1>
+    <button onclick="testRegister()">Test Register API</button>
+    <div id="result"></div>
+
+    <script>
+        function testRegister() {
+            const resultDiv = document.getElementById('result');
+            resultDiv.innerHTML = 'Testing register API...';
+
+            // 测试后端API
+            axios.post('http://localhost:5002/api/users/register', {
+                name: '测试用户',
+                email: 'newtest@example.com',
+                password: '123456',
+                role: 'tenant',
+                phone: '13800138000'
+            })
+            .then(response => {
+                resultDiv.innerHTML = `
+                    <h3>Success:</h3>
+                    <pre>${JSON.stringify(response.data, null, 2)}</pre>
+                `;
+            })
+            .catch(error => {
+                resultDiv.innerHTML = `
+                    <h3>Error:</h3>
+                    <p>Status: ${error.response?.status || 'No response'}</p>
+                    <pre>${JSON.stringify(error.response?.data || error.message, null, 2)}</pre>
+                `;
+            });
+        }
+    </script>
+</body>
+</html>

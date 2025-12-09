@@ -1,0 +1,137 @@
+/* 全局响应式样式 */
+@media (max-width: 768px) {
+  /* 基础样式 */
+  body {
+    font-size: 14px;
+  }
+
+  /* 卡片样式 */
+  .ant-card {
+    margin: 8px;
+    border-radius: 8px;
+  }
+
+  /* 表单样式 */
+  .ant-form-item-label > label {
+    font-size: 14px;
+  }
+
+  .ant-form-item-control-input-content {
+    font-size: 14px;
+  }
+
+  /* 按钮样式 */
+  .ant-btn {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  /* 输入框样式 */
+  .ant-input {
+    font-size: 14px;
+  }
+
+  /* 表格样式 */
+  .ant-table {
+    font-size: 12px;
+  }
+
+  .ant-table-thead > tr > th {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  .ant-table-tbody > tr > td {
+    font-size: 12px;
+    padding: 8px;
+  }
+
+  /* 模态框样式 */
+  .ant-modal {
+    width: 95% !important;
+    margin: 0 auto;
+  }
+
+  .ant-modal-body {
+    padding: 16px;
+  }
+
+  /* 选择器样式 */
+  .ant-select {
+    font-size: 14px;
+  }
+
+  /* 标签样式 */
+  .ant-tag {
+    font-size: 10px;
+    padding: 2px 6px;
+  }
+
+  /* 标题样式 */
+  h1, h2, h3, h4, h5, h6 {
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+
+  /* 搜索框样式 */
+  .ant-input-search {
+    width: 100% !important;
+    margin-top: 10px;
+  }
+
+  /* 布局样式 */
+  .ant-layout-header {
+    padding: 0 12px;
+  }
+
+  .ant-layout-content {
+    padding: 12px;
+  }
+
+  /* 租户页面特定样式 */
+  .tenant-profile-card {
+    padding: 12px;
+  }
+
+  .tenant-houses-filter {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .tenant-houses-filter .ant-space {
+    margin-bottom: 10px;
+  }
+
+  /* 上传组件样式 */
+  .ant-upload-list-picture-card .ant-upload-list-item {
+    width: 80px;
+    height: 80px;
+  }
+
+  /* 菜单样式 */
+  .ant-menu-item {
+    font-size: 14px;
+  }
+
+  /* 页头样式 */
+  .ant-layout-header .ant-btn {
+    font-size: 16px;
+    width: 28px;
+    height: 28px;
+  }
+
+  .ant-layout-header .logo {
+    font-size: 14px;
+  }
+}
+
+/* 平板设备优化 */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .ant-modal {
+    width: 80% !important;
+  }
+
+  .ant-input-search {
+    width: 250px !important;
+  }
+}
